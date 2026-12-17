@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShoeStoreApp/ShoeStoreApp.csproj" />
+  <Project Path="ShoeStoreLibrary/ShoeStoreLibrary.csproj" />
+</Solution>

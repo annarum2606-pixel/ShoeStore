@@ -1,0 +1,71 @@
+﻿<Window x:Class="ShoeStoreApp.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ShoeStoreApp"
+        Title="ООО «Чудо Обувь» — Авторизация"
+        Icon="pack://application:,,,/Resources/logo.png"
+        FontFamily="Calibri"
+        FontSize="15"
+        Background="#FFFFFF"
+        Height="420" Width="450"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Шапка окна (#D2F6E7) -->
+        <Border Grid.Row="0" Background="#D2F6E7" Padding="15,10">
+            <Grid>
+                <Image Source="pack://application:,,,/Resources/logo.png" 
+                       HorizontalAlignment="Left" 
+                       Stretch="Uniform"/>
+                <TextBlock Text="Вход в систему" 
+                           FontSize="22" 
+                           FontWeight="Bold" 
+                           HorizontalAlignment="Center" 
+                           VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
+
+        <!-- Форма ввода логина -->
+        <StackPanel Grid.Row="1" Margin="40,25" VerticalAlignment="Center">
+            <TextBlock Text="Введите ваш логин (пароль не требуется):" 
+                       Margin="0,0,0,8"/>
+
+            <TextBox x:Name="LoginTextBox" 
+                     Height="35" 
+                     Padding="8,5" 
+                     VerticalContentAlignment="Center"
+                     BorderBrush="#70B2AF"
+                     BorderThickness="1"
+                     Margin="0,0,0,20"/>
+
+            <!-- Акцентная кнопка (#70B2AF) -->
+            <Button Content="Войти" 
+                    Height="38" 
+                    Background="#70B2AF" 
+                    Foreground="#FFFFFF"
+                    FontWeight="Bold"
+                    BorderThickness="0"
+                    Cursor="Hand"
+                    Click="LoginButton_Click"
+                    Margin="0,0,0,12"/>
+
+            <!-- Кнопка для неавторизованного пользователя -->
+            <Button Content="Войти как гость (просмотр каталога)" 
+                    Height="34" 
+                    Background="#D2F6E7" 
+                    Foreground="#000000"
+                    BorderBrush="#70B2AF"
+                    BorderThickness="1"
+                    Cursor="Hand"
+                    Click="GuestButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
